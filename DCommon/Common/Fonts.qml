@@ -12,6 +12,7 @@ Singleton {
     readonly property string display: dmSerifDisplayFont.name || "DM Serif Display"
     readonly property string notable: notableFont.name || "Notable"
     readonly property string gochiHand: gochiHandFont.name || "Gochi Hand"
+    readonly property string titanOne: titanOneFont.name || "Titan One"
     readonly property var bundledFamilies: [display, notable, gochiHand]
     readonly property string system: Qt.application.font.family
     readonly property string systemMono: "monospace"
@@ -87,6 +88,11 @@ Singleton {
     FontLoader {
         id: gochiHandFont
         source: Qt.resolvedUrl("../assets/fonts/gochi-hand/GochiHand-Regular.ttf")
+    }
+
+    FontLoader {
+        id: titanOneFont
+        source: Qt.resolvedUrl("../assets/fonts/titan-one/TitanOne-Regular.ttf")
     }
 
     FontLoader {
